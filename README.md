@@ -83,7 +83,7 @@ Curiosity doesn't really switch off after work. :)
 
 Always happy to connect, exchange ideas, learn something new, or collaborate on interesting things!
 
-[LinkedIn](https://www.linkedin.com/in/aasthamehtatech/) · [Medium]([YOUR_MEDIUM_URL](https://medium.com/@aasthatecho))
+[LinkedIn](https://www.linkedin.com/in/aasthamehtatech/) · [Medium](https://medium.com/@aasthatecho)
 
 ---
 
